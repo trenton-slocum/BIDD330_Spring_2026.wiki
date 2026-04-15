@@ -1,7 +1,7 @@
 **Introduction**\
 	This document serves as a manual to describe how to perform multiple functions when creating a Power BI report and dashboard, such as using AI tools and connecting to a server to secure source data. 
 
-**Server Connection**
+**Server Connection**\
 	Connection to a server to load a data source is significantly more efficient than connection to multiple csv files. When using csv files, it can be difficult to juggle multiple documents and connect separate tables. In addition, when/if the data changes, the csv files need to be processed again and reloaded into PowerBI completely. Connection to a server might be complicated at first, but after completing the initial connection, one does not need to connect again and can simply refer to the server for data updates or additions.
 	Connection is relatively simply. First, go to the home tab on Power BI and click the ‘SQL Server’ button. Enter the server’s name into the prompt box and click ok. It will then prompt to use the sign-in credentials. After all of this is completed, connection to the server is complete!
  
@@ -11,7 +11,7 @@ Figure 1: Enter the Server Name when prompted
 Figure 2: Data Table loading menu
 	When this is complete, you have successfully connected to a server and imported data rather than using multiple csv files.
 
-**Power BI** - [Answer_HW1 - BIDD330_HW1_TrentonSlocum - Power BI](https://app.powerbi.com/groups/777f92d5-bef3-4145-92de-7ca2a66d192b/reports/9a309156-920c-46a2-b0e4-bdddab7a1e90/ReportSection?experience=power-bi)
+**Power BI** - [Answer_HW1 - BIDD330_HW1_TrentonSlocum - Power BI](https://app.powerbi.com/groups/777f92d5-bef3-4145-92de-7ca2a66d192b/reports/9a309156-920c-46a2-b0e4-bdddab7a1e90/ReportSection?experience=power-bi)\
 	The creation of this PowerBI report and dashboard mainly involved two steps: identifying and creating measures for reporting, then assigning each measure to the appropriate location on the dashboard to best show the related data/analytics.
  
 Figure 3: Power BI report and dashboard
@@ -20,7 +20,7 @@ Figure 3: Power BI report and dashboard
 Figure 4: Fact Covid Total Row Count location and DAX code
 	Follow the mentioned steps for the additional measures to complete the full dashboard.
 
-**AI Tooling**
+**AI Tooling**\
 	We use an AI tool to translate DAX code for each measure into familiar SQL code. This is a relatively simple step that requires knowledge of copy/paste and using the internet. The AI tool used in this instance is ChatGPT.
 	The first step is to set up our ChatGPT environment with the prompt: “Convert this Power BI DAX code to SQL.” This will let Chat know what the task is and prepare it to make the conversion. 
  
@@ -29,5 +29,5 @@ Figure 5: Preparing the ChatGPT environment
  
 Figure 6: DAX code input and SQL code output
 
-**Conclusion**
+**Conclusion**\
 In summary, this manual outlined the key steps involved in building a Power BI report and dashboard, beginning with connecting to a SQL Server data source, then importing the necessary tables, creating DAX measures, and organizing those measures into effective visualizations. It also demonstrated how AI tooling such as ChatGPT can support the reporting process by translating DAX expressions into SQL, making the logic behind calculations easier to understand and communicate. Together, these steps show how Power BI, data modeling, and AI tools can be used to create a more efficient, flexible, and insightful analytics workflows.
