@@ -5,7 +5,7 @@
 	Connection to a server to load a data source is significantly more efficient than connection to multiple csv files. When using csv files, it can be difficult to juggle multiple documents and connect separate tables. In addition, when/if the data changes, the csv files need to be processed again and reloaded into PowerBI completely. Connection to a server might be complicated at first, but after completing the initial connection, one does not need to connect again and can simply refer to the server for data updates or additions.\
 	Connection is relatively simply. First, go to the home tab on Power BI and click the ‘SQL Server’ button. Enter the server’s name into the prompt box and click ok. It will then prompt to use the sign-in credentials. After all of this is completed, connection to the server is complete!
 
-<img width="727" height="369" alt="image" src="https://github.com/user-attachments/assets/1564da35-dc91-4622-b47b-67fa61c77c27" />
+<img width="727" height="369" alt="image" src="https://github.com/user-attachments/assets/1564da35-dc91-4622-b47b-67fa61c77c27" />\
 Figure 1: Enter the Server Name when prompted
 
 	Once connected to the server, it is possible to choose which databases and tables to load into your PowerBI model! Do not worry about the possibility of forgetting to load data, it is simple to return to this page and load additional tables at a later point in time. Once the appropriate tables are selected, click ‘Load’ and wait for them to import into the model.
