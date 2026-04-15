@@ -1,4 +1,4 @@
-**Introduction**
+**Introduction**\
 	This document serves as a manual to describe how to perform multiple functions when creating a Power BI report and dashboard, such as using AI tools and connecting to a server to secure source data. 
 
 **Server Connection**
