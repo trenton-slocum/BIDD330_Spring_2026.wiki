@@ -9,17 +9,19 @@
 Figure 1: Enter the Server Name when prompted\
 \
 	Once connected to the server, it is possible to choose which databases and tables to load into your PowerBI model! Do not worry about the possibility of forgetting to load data, it is simple to return to this page and load additional tables at a later point in time. Once the appropriate tables are selected, click ‘Load’ and wait for them to import into the model.
- 
+<img width="853" height="679" alt="image" src="https://github.com/user-attachments/assets/f36c7eba-72ea-40c2-8b8d-b02005386a24" />\
 Figure 2: Data Table loading menu\
-	When this is complete, you have successfully connected to a server and imported data rather than using multiple csv files.
-
+	When this is complete, you have successfully connected to a server and imported data rather than using multiple csv files.\
+\
 **Power BI** - [Answer_HW1 - BIDD330_HW1_TrentonSlocum - Power BI](https://app.powerbi.com/groups/777f92d5-bef3-4145-92de-7ca2a66d192b/reports/9a309156-920c-46a2-b0e4-bdddab7a1e90/ReportSection?experience=power-bi)\
 	The creation of this PowerBI report and dashboard mainly involved two steps: identifying and creating measures for reporting, then assigning each measure to the appropriate location on the dashboard to best show the related data/analytics.
- 
+<img width="975" height="557" alt="image" src="https://github.com/user-attachments/assets/c3274597-6bba-4096-bfc3-ad184bcd09d6" />\
 Figure 3: Power BI report and dashboard\
+\
 	We covered importing the data from the server in the above section. The next step is to identify which measures need to be created then writing the necessary DAX code to accomplish this measure. An example is the “Fact Covid Total Row Count” measure from the donut chart above. This donut chart measures the number of total rows in the tables we are using. This specific measure shows the total row count in the FactCovid table. Completing this step involves navigating to the fact table, creating a new measure, writing the DAX code, and dragging the new measure onto the donut table.
- 
+<img width="975" height="329" alt="image" src="https://github.com/user-attachments/assets/e18aead0-9184-4875-9467-9fc9ad702c90" />\
 Figure 4: Fact Covid Total Row Count location and DAX code\
+\
 	Follow the mentioned steps for the additional measures to complete the full dashboard.
 
 **AI Tooling**\
