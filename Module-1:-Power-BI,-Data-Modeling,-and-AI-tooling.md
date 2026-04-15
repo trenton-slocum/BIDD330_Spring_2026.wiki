@@ -27,10 +27,11 @@ Figure 4: Fact Covid Total Row Count location and DAX code\
 **AI Tooling**\
 	We use an AI tool to translate DAX code for each measure into familiar SQL code. This is a relatively simple step that requires knowledge of copy/paste and using the internet. The AI tool used in this instance is ChatGPT.
 	The first step is to set up our ChatGPT environment with the prompt: “Convert this Power BI DAX code to SQL.” This will let Chat know what the task is and prepare it to make the conversion. 
- 
+<img width="975" height="243" alt="image" src="https://github.com/user-attachments/assets/17a08634-8f65-4934-bc2c-6bc4309243fa" />\
 Figure 5: Preparing the ChatGPT environment\
+\
 	Now we can paste any and all DAX code into the prompt box and press enter. ChatGPT will intake the DAX code and output the converted SQL code.
- 
+<img width="976" height="577" alt="image" src="https://github.com/user-attachments/assets/4cf28b18-39ee-443b-be50-f81efb8b970c" />\
 Figure 6: DAX code input and SQL code output\
 
 **Conclusion**\
