@@ -1,0 +1,7 @@
+The Bing COVID data issue showed me why data quality matters before building reports. The dataset was imported into SQL Server, but many important fields, such as confirmed cases, deaths, recovered cases, latitude, longitude, and dates, were stored as text instead of the correct numeric or date data types. This made the import easier, but it created problems for analysis and reporting later.
+
+In Power BI, this issue matters because visuals, slicers, relationships, and DAX measures depend on clean data. If numbers are stored as text, calculations like totals, TOP 5s, and comparisons may not work correctly. I can spend hours and hours making my dashboard look as pretty as I want, but none of that will matter if the numbers are wrong because of hidden data issues.
+
+Jupyter Notebook can help me see how Python can be uses to check and analyze data before it is used in Power BI. By connection to SQL Server, running queries, and loading results into pandas DataFrames, I can inspect the data and better understand whether it was ready for reporting.
+
+In the future, I would apply this process by first checking the raw data, identifying data type or quality issues, cleaning the data through SQL, Python, or views, and then validating the results before building visuals. GitHub could help organize and track the SQL scripts, Python notebooks, and documentation for the project.
